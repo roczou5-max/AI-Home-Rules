@@ -1,0 +1,69 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain": [
+        "localhost"
+      ],
+      "domain_suffix": [
+        "cn",
+        "baidu.com",
+        "bdstatic.com",
+        "bdimg.com",
+        "baidubce.com",
+        "bilibili.com",
+        "bilivideo.com",
+        "hdslb.com",
+        "biliapi.net",
+        "qq.com",
+        "qpic.cn",
+        "gtimg.com",
+        "weixin.qq.com",
+        "taobao.com",
+        "tmall.com",
+        "alicdn.com",
+        "alipay.com",
+        "alipayobjects.com",
+        "jd.com",
+        "360buyimg.com",
+        "douyin.com",
+        "douyinvod.com",
+        "douyinpic.com",
+        "byteimg.com",
+        "toutiao.com",
+        "xiaohongshu.com",
+        "xhscdn.com",
+        "zhihu.com",
+        "zhimg.com",
+        "163.com",
+        "126.com",
+        "126.net",
+        "netease.com",
+        "mihoyo.com",
+        "mi.com",
+        "xiaomi.com",
+        "miui.com",
+        "duokan.com",
+        "meituan.com",
+        "dianping.com",
+        "pinduoduo.com",
+        "yangkeduo.com",
+        "quark.cn",
+        "uc.cn",
+        "aliyundrive.com",
+        "alipan.com",
+        "aliyundrive.net",
+        "weibo.com",
+        "sinaimg.cn",
+        "youku.com",
+        "iqiyi.com"
+      ]
+    },
+    {
+      "ip_cidr": [
+        "127.0.0.0/8",
+        "::1/128"
+      ]
+    }
+  ]
+}
