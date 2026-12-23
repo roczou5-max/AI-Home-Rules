@@ -14,6 +14,15 @@
         "gvt1.com",
         "gvt2.com",
         "gvt3.com"
+      ],
+      "domain": [
+        "play.googleapis.com",
+        "play-fe.googleapis.com",
+        "play-lh.googleusercontent.com",
+        "play-apps-features.googleusercontent.com",
+        "android.googleapis.com",
+        "redirector.gvt1.com",
+        "dl.l.google.com"
       ]
     }
   ]
