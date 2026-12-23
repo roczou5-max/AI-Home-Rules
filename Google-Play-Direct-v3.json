@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "play.google.com",
+        "android.com",
+        "google-analytics.com",
+        "dl.google.com",
+        "dl-ssl.google.com",
+        "android.clients.google.com",
+        "android.apis.google.com",
+        "ggpht.com",
+        "gvt1.com",
+        "gvt2.com",
+        "gvt3.com"
+      ]
+    }
+  ]
+}
